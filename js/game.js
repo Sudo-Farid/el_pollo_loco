@@ -13,8 +13,7 @@ function startGame() {
 }
 
 window.addEventListener("keydown" , (e) => {
-    console.log(e);
-    console.log(e.key);
+  
     if(e.key == "ArrowUp") {
         keyboard.up = true;
     }
